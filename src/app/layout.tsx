@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://km4-brothers.web.app"), // 도메인을 연결하면 바꾼다
   title: "KM4 BROTHERS",
   description: "KM4 BROTHERS는 학생회 회계 서비스 CampusFlow를 만듭니다.",
   openGraph: { type: "website", locale: "ko_KR", siteName: "KM4 BROTHERS" },
