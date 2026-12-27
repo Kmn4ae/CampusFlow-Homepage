@@ -5,13 +5,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://km4-brothers.web.app"), // 도메인을 연결하면 바꾼다
   title: "KM4 BROTHERS",
-  description: "KM4 BROTHERS는 학생회 회계 서비스 CampusFlow를 만듭니다.",
+  description: "KM4 BROTHERS는 정형화시킬 수 있는 기술을 제공하는 소프트웨어 기업입니다. 학생회 회계 서비스 CampusFlow를 만들고 있습니다.",
   openGraph: { type: "website", locale: "ko_KR", siteName: "KM4 BROTHERS" },
   twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f5f7f5", // globals.css의 --color-page와 같은 값
+  themeColor: "#111110", // globals.css의 --color-ink와 같은 값
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           referrerPolicy="no-referrer"
         />
       </head>
-      <body className="bg-page text-ink antialiased">{children}</body>
+      <body className="bg-paper text-ink antialiased">{children}</body>
     </html>
   );
 }

@@ -16,7 +16,7 @@ export default function LedgerPreview() {
   return (
     <figure>
       <div className="sm:pl-24">
-        <div className="relative z-10 w-56 -rotate-2 bg-paper px-5 py-5 text-xs shadow-[0_8px_24px_rgb(23_32_27/0.12)] sm:-ml-24">
+        <div className="relative z-10 w-56 -rotate-2 bg-paper px-5 py-5 text-xs shadow-[0_8px_24px_rgb(17_17_16/0.14)] sm:-ml-24">
           <p className="text-center text-sm font-medium">영수증</p>
           <dl className="mt-3 space-y-1 border-t border-dashed border-ink-muted pt-3 tabular-nums">
             {RECEIPT.map(([name, price]) => (
@@ -32,11 +32,11 @@ export default function LedgerPreview() {
           </dl>
         </div>
 
-        <div className="-mt-8 rounded-xl border border-line bg-paper px-4 pb-4 pt-14 sm:px-6 sm:pb-6">
+        <div className="-mt-8 border border-line bg-paper px-4 pb-4 pt-14 sm:px-6 sm:pb-6">
           <table className="w-full text-sm tabular-nums">
             <caption className="sr-only">학생회 장부 예시</caption>
             <thead className="text-left text-xs text-ink-muted">
-              <tr className="border-b border-ledger">
+              <tr className="border-b border-ink">
                 <th className="w-14 py-2 pl-2 font-medium">날짜</th>
                 <th className="py-2 font-medium">내용</th>
                 <th className="py-2 pr-2 text-right font-medium">금액(원)</th>
@@ -44,13 +44,13 @@ export default function LedgerPreview() {
             </thead>
             <tbody>
               {ROWS.map((row) => (
-                <tr key={row.date} className={`h-12 border-b border-line ${row.fromReceipt ? "bg-ledger-soft font-medium" : ""}`}>
+                <tr key={row.date} className={`h-12 border-b border-line ${row.fromReceipt ? "bg-wash font-medium" : ""}`}>
                   <td className="pl-2 text-ink-muted">{row.date}</td>
                   <td>
                     <span className="flex items-center gap-2">
                       {row.name}
                       {row.fromReceipt && (
-                        <span className="grid size-9 shrink-0 -rotate-12 place-items-center rounded-full border-2 border-stamp text-xs font-bold text-stamp">
+                        <span className="shrink-0 -rotate-6 border-2 border-stamp px-2 py-0.5 text-xs font-bold text-stamp">
                           승인
                         </span>
                       )}
@@ -72,7 +72,7 @@ export default function LedgerPreview() {
             </div>
             <div className="text-right">
               <dt className="text-ink-muted">차액</dt>
-              <dd className="mt-1 font-bold text-ledger">0원</dd>
+              <dd className="mt-1 font-bold text-ink">0원</dd>
             </div>
           </dl>
         </div>
